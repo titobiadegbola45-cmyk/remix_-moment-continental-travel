@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Moment continental travel",
+  "description": "A professional Nigerian agency for pilgrimage, study abroad, and international tours, featuring a clean green and white design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
